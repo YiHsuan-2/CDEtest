@@ -15,7 +15,7 @@ import {
   CHAPTER_3_QUESTIONS,
   CHAPTER_4_BANK_VERSION,
   CHAPTER_4_QUESTIONS,
-} from '../data/chapter4Questions';
+} from '../data/chapter3_4Questions';
 import {
   CHAPTER_5_BANK_VERSION,
   CHAPTER_5_QUESTIONS,
