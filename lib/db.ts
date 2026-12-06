@@ -13,8 +13,6 @@ import {
 import {
   CHAPTER_3_BANK_VERSION,
   CHAPTER_3_QUESTIONS,
-} from '../data/chapter3Questions';
-import {
   CHAPTER_4_BANK_VERSION,
   CHAPTER_4_QUESTIONS,
 } from '../data/chapter4Questions';
