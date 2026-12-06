@@ -1,0 +1,6 @@
+{
+  "name": "學研題庫精練室 — 30章選擇與問答自主練習系統",
+  "description": "支援30個章節大規模題庫匯入、選擇題與問答題獨立或綜合練習、自動生成每章錯題解析報告與完整學習進度追蹤的專業自主學習工具。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
